@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-07",
   "cards": [
     {
       "id": "axis_atlas",
@@ -7,49 +7,39 @@
       "color": "#6B2D8B",
       "tp": [
         {
-          "a": "Aeroplan",
-          "r": "5:4",
-          "p": "aeroplan"
-        },
-        {
           "a": "Flying Blue",
-          "r": "5:4",
+          "r": "1:2",
           "p": "flying_blue"
         },
         {
-          "a": "Air India",
-          "r": "5:4",
-          "p": "flying_returns"
-        },
-        {
-          "a": "The British Airways Club",
-          "r": "5:4",
-          "p": "avios_ba"
-        },
-        {
-          "a": "Cathay",
-          "r": "5:4",
-          "p": "asia_miles"
-        },
-        {
-          "a": "Ethiopian Airlines",
-          "r": "5:4",
-          "p": "sheba_miles"
-        },
-        {
-          "a": "Etihad Guest",
-          "r": "5:4",
-          "p": "etihad_guest"
-        },
-        {
           "a": "KrisFlyer",
-          "r": "5:4",
+          "r": "1:2",
           "p": "krisflyer"
         },
         {
-          "a": "Turkish Airlines",
-          "r": "5:4",
+          "a": "Miles&Smiles",
+          "r": "1:2",
           "p": "miles_smiles"
+        },
+        {
+          "a": "Etihad Guest",
+          "r": "1:2",
+          "p": "etihad_guest"
+        },
+        {
+          "a": "Club Vistara",
+          "r": "1:1",
+          "p": "club_vistara"
+        },
+        {
+          "a": "Flying Returns",
+          "r": "1:1",
+          "p": "flying_returns"
+        },
+        {
+          "a": "LifeMiles",
+          "r": "1:2",
+          "p": "lifemiles"
         }
       ]
     },
@@ -59,49 +49,24 @@
       "color": "#1A1A2E",
       "tp": [
         {
-          "a": "Aeroplan",
-          "r": "5:4",
-          "p": "aeroplan"
-        },
-        {
           "a": "Flying Blue",
-          "r": "5:4",
+          "r": "5:2",
           "p": "flying_blue"
         },
         {
-          "a": "Air India",
-          "r": "5:4",
-          "p": "flying_returns"
-        },
-        {
-          "a": "The British Airways Club",
-          "r": "5:4",
-          "p": "avios_ba"
-        },
-        {
-          "a": "Cathay",
-          "r": "5:4",
-          "p": "asia_miles"
-        },
-        {
-          "a": "Ethiopian Airlines",
-          "r": "5:4",
-          "p": "sheba_miles"
-        },
-        {
-          "a": "Etihad Guest",
-          "r": "5:4",
-          "p": "etihad_guest"
-        },
-        {
           "a": "KrisFlyer",
-          "r": "5:4",
+          "r": "5:2",
           "p": "krisflyer"
         },
         {
-          "a": "Turkish Airlines",
-          "r": "5:4",
+          "a": "Miles&Smiles",
+          "r": "5:2",
           "p": "miles_smiles"
+        },
+        {
+          "a": "Club Vistara",
+          "r": "5:4",
+          "p": "club_vistara"
         }
       ]
     },
@@ -111,49 +76,24 @@
       "color": "#800020",
       "tp": [
         {
-          "a": "Aeroplan",
-          "r": "5:4",
-          "p": "aeroplan"
-        },
-        {
           "a": "Flying Blue",
-          "r": "5:4",
+          "r": "2:1",
           "p": "flying_blue"
         },
         {
-          "a": "Air India",
-          "r": "5:4",
-          "p": "flying_returns"
-        },
-        {
-          "a": "The British Airways Club",
-          "r": "5:4",
-          "p": "avios_ba"
-        },
-        {
-          "a": "Cathay",
-          "r": "5:4",
-          "p": "asia_miles"
-        },
-        {
-          "a": "Ethiopian Airlines",
-          "r": "5:4",
-          "p": "sheba_miles"
-        },
-        {
-          "a": "Etihad Guest",
-          "r": "5:4",
-          "p": "etihad_guest"
-        },
-        {
           "a": "KrisFlyer",
-          "r": "5:4",
+          "r": "2:1",
           "p": "krisflyer"
         },
         {
-          "a": "Turkish Airlines",
-          "r": "5:4",
+          "a": "Miles&Smiles",
+          "r": "2:1",
           "p": "miles_smiles"
+        },
+        {
+          "a": "Etihad Guest",
+          "r": "2:1",
+          "p": "etihad_guest"
         }
       ]
     },
